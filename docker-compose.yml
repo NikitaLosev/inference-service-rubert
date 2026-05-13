@@ -1,0 +1,5 @@
+services:
+  embed:
+    build: .
+    ports:
+      - "6767:8000"
